@@ -31,7 +31,7 @@ export const FormSection = () => {
 					onChange={handleNipPrefixChange}
 				/>
 				<p className="text-xs text-muted-foreground">
-					NIP = prefix + 8 losowych cyfr (np. testEr108412345678)
+					NIP = prefix + 8 random digits (e.g., testEr108412345678)
 				</p>
 			</SectionWrapper>
 		</>

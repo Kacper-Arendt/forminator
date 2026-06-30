@@ -36,16 +36,17 @@ export const Fill = () => {
 
 	return (
 		<div className="flex flex-col gap-2 px-2 py-4">
-			<Button className="w-full" onClick={handleFill}>
+			<Button className="w-full" onClick={handleFill} variant={isDemoForm ? "outline" : "default"}>
 				Fill form
 			</Button>
-			<Button
-				className="w-full"
-				variant={isDemoForm ? "default" : "outline"}
-				onClick={handleDemoFill}
-			>
-				Wypełnij demo{isDemoForm ? " ✓" : ""}
-			</Button>
+			{isDemoForm && (
+				<Button
+					className="w-full"
+					onClick={handleDemoFill}
+				>
+					Fill demo
+				</Button>
+			)}
 			{!disableSendStats && <TotalCount refreshKey={refreshKey} />}
 		</div>
 	);
